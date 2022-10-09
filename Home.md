@@ -1,0 +1,1 @@
+The project Wiki can be found here: https://niklasopf.atlassian.net/wiki/spaces/WEEK/overview
